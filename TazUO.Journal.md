@@ -13,4 +13,4 @@
 ## Settings
 Font settings in `Options->Fonts` are applied to the journal  
 
-You can adjust the journal opacity and background color under `Options->General`
+You can adjust the journal opacity, background color, and choice of gump style under `Options->General`
