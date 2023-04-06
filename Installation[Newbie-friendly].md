@@ -1,5 +1,6 @@
-This is an alternative version of the offical CUO client.
+# This is an alternative version of the offical CUO client.
 
+## Migrating from another CUO installation(Keep your settings and profile data)
 Installation is easy:
 
 1. `build` the project **OR** downloaded the [latest release](https://github.com/bittiez/ClassicUO/releases/latest)
@@ -15,3 +16,8 @@ Installation is easy:
 
 Your finished directory should look something like this(with a few more files than this):
 ![image](https://user-images.githubusercontent.com/3859393/222996710-c5ead68e-4ac0-46ad-8308-b1edd03b6710.png)
+
+## Fresh install
+
+Follow the steps above, skipping step `3`. 
+Run ClassicUO.exe once, it will create a `settings.json` file that you will need to populate with your UO directory, server info and optional assitant
