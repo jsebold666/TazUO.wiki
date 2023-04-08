@@ -1,5 +1,5 @@
 # Updater and Launcher
-We have created a separate launcher/updater for TazUO, it's very easy to use:
+We have created a separate launcher/updater for TazUO, it's very easy to use:  
 [Download](https://github.com/bittiez/ClassicUO/releases/tag/Updater)
 
 ## Installation
