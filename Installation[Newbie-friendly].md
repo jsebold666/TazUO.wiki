@@ -24,3 +24,8 @@ Your finished directory should look something like this(with a few more files th
 
 Follow the steps above, skipping step `3`. 
 Run ClassicUO.exe once, it will create a `settings.json` file that you will need to populate with your UO directory, server info and optional assitant
+
+
+## ⚠️ FAQ
+### "It's telling me my UO directory is invalid"  
+Make sure you either copied your `settings.json` and `/data/` folder over to the new directory ***or*** you have edited your `settings.json` with the correct information.
