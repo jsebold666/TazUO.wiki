@@ -5,4 +5,6 @@ We have created a separate launcher/updater for TazUO, it's very easy to use:
 ℹ️ This will work best if you do this in a new directory, such as `C:/Program Files/TazUO/`
 
 * Unzip the updater files into a directory, anywhere you want.
-*
+* Run Updater.exe
+* This will create a TazUO directory inside this folder for storing all of TazUO then it will proceed to download the most recent version.
+* Now you'll just need to copy your `data` folder and `settings.json` file into the new TazUO/ directory, now you can delete your old TazUO and not worry about download and extracting updates anymore!
