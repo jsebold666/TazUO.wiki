@@ -1,5 +1,8 @@
 # This is an alternative version of the offical CUO client.
 
+## Using our launcher/updater
+See [TazUO.Updater-Launcher](https://github.com/bittiez/ClassicUO/wiki/TazUO.Updater-Launcher)
+
 ## Migrating from another CUO installation(Keep your settings and profile data)
 Installation is easy:
 
