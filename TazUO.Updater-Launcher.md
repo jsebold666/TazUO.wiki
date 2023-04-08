@@ -9,3 +9,7 @@ We have created a separate launcher/updater for TazUO, it's very easy to use:
 * Run Updater.exe
 * This will create a TazUO directory inside this folder for storing all of TazUO then it will proceed to download the most recent version.
 * Now you'll just need to copy your `data` folder and `settings.json` file into the new TazUO/ directory, now you can delete your old TazUO and not worry about download and extracting updates anymore!
+
+## .net required
+ℹ️ Upon first run this should prompt you to download the correct .net package needed to run, but in case it does not you can get it here:  
+https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-3.1.32-windows-x64-installer
