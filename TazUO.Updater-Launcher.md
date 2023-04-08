@@ -15,5 +15,5 @@ We have created a separate launcher/updater for TazUO, it's very easy to use:
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-3.1.32-windows-x64-installer
 
 ## ⚠️ FAQ
-###"It's telling me my UO directory is invalid"  
+### "It's telling me my UO directory is invalid"  
 Make sure you either copied your `settings.json` and `/data/` folder over to the new directory ***or*** you have edited your `settings.json` with the correct information.
