@@ -12,3 +12,4 @@ Use the side menu to view details about TazUO features ------------->
 
 # Features
 * [Alternate paperdoll](TazUO.Alternate-Paperdoll)
+* [Alternate paperdoll](TazUO.Alternate-Paperdoll)
