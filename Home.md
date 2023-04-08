@@ -9,3 +9,6 @@ TazUO is trying to add features requested by players that don't necessarily emul
 Check out our [discord](https://discord.gg/SqwtB5g95H) to get active, give input and suggest new features!
 
 Use the side menu to view details about TazUO features ------------->
+
+# Features
+* [Alternate paperdoll](TazUO.Alternate-Paperdoll)
