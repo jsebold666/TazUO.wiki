@@ -7,6 +7,7 @@ The main reason for this version of ClassicUO!
 * [Anchorable](#Anchorable)
 * [Visual Customization](#Visual-Customization)
 * [Item Comparisons](#Item-Comparisons)
+* [Quick move](#Quick-move)
 * Can toggle off if you like the old containers more (Options -> Containers)
 * Target the background of the gump to target the corpse or container
 * More small QOL features not listed here
@@ -65,9 +66,17 @@ You can scale the size of the grids and/or items if you want them smaller or lar
 ![image](https://user-images.githubusercontent.com/3859393/227375628-33ec6f91-dc3c-4e3d-beee-d15fc8660a23.png)  
 Compare items you are hovering over with items you have equipped!
 
+### Quick move
+
 ***
+![GIF](https://user-images.githubusercontent.com/3859393/230727143-a76c73c2-9ad7-4377-89c7-6d04876a8727.gif)
+![GIF](https://user-images.githubusercontent.com/3859393/230727146-0dbab54b-20d9-46e0-912f-72d07898e679.gif)
+
+Quickly select (by `Alt + Left Click`) items in grid containers to move multiple items to another container
 
 # Screenshots
+
+***
 
 ![image](https://user-images.githubusercontent.com/3859393/227367717-4ecbbfa7-abbf-4622-8eb5-3acf6a211b0c.png)
 
