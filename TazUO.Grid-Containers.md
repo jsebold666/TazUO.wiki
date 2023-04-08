@@ -63,7 +63,7 @@ You can scale the size of the grids and/or items if you want them smaller or lar
 
 ***
 
-![image](https://user-images.githubusercontent.com/3859393/227375628-33ec6f91-dc3c-4e3d-beee-d15fc8660a23.png)  
+![image](https://user-images.githubusercontent.com/3859393/230727285-57c3427b-7f16-4bd5-9eec-2e4cc01c6b55.png)  
 Compare items you are hovering over with items you have equipped!
 
 ### Quick move
