@@ -15,6 +15,9 @@ We have created a separate launcher/updater for TazUO, it's very easy to use:
 /Updater.exe
 /TazUO/TazUO Files here
 ```
+![image](https://user-images.githubusercontent.com/3859393/230791853-bf738e66-65bd-487d-a330-64f1623abbaf.png)
+![image](https://user-images.githubusercontent.com/3859393/230791877-b385892b-72be-4417-a7a6-85a800a87541.png)
+
 
 ## .net required
 ℹ️ Upon first run this should prompt you to download the correct .net package needed to run, but in case it does not you can get it here:  
