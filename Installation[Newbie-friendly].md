@@ -12,7 +12,9 @@ Installation is easy:
 
 3. Copy your old `settings.json` and `/Data/` folder from your old CUO install into your new directory
 
-       You can skip this step(3) if you don't want your old settings and profiles(macros/gumps/spell bars/etc) copied over
+       You may need to edit settings.json and update your ultimaonlinedirectory location.
+
+       You can skip this step(3) if you don't want your old settings and profiles(macros/gumps/spell bars/etc) copied over.
 
 4. Run ClassicUO.exe in your new directory!
 
