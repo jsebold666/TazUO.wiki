@@ -4,3 +4,4 @@ This feature is a work in progress, but for now *most* gumps can be locked by `C
 ### Notes
 * This may not work with certain gumps  
 * This will not transfer over with profile overrides
+* This does not work on anchored gumps
