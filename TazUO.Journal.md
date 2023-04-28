@@ -5,6 +5,7 @@
 * Has tabs for different message types
 * Customize background color and opacity
 * Can be anchored to world map or grid containers
+* Up to `1000` entries, up from `199` previously
 
 ![image](https://user-images.githubusercontent.com/3859393/227384051-1c1aafef-791b-4f21-9eb2-dd9a67ba4c72.png)
 
