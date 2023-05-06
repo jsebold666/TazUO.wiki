@@ -1,8 +1,15 @@
 # TTF Fonts
 We will slowly be incorporating the ability to use custom fonts *in select gumps*  
 
-The journal gump will be the first to have this option:  
-![image](https://user-images.githubusercontent.com/3859393/235991315-33f6e0b8-4650-480f-a140-0fba769a3105.png)
+Fonts will be placed under `TazUO/Fonts/`  
 
-You will need to provide your own `.ttf` fonts for us though as most have licensing restrictions so I cannot redistribute them.  
-Fonts will be placed under `TazUO/Fonts/`
+# Journal
+![image](https://user-images.githubusercontent.com/3859393/235991315-33f6e0b8-4650-480f-a140-0fba769a3105.png)  
+![image](https://user-images.githubusercontent.com/3859393/236592216-bc85ccd7-0c0c-4a02-9e7e-eb1383ff5e72.png)
+
+
+# Tooltips
+Tooltips will be available soon
+
+# On screen "System messages"
+![image](https://user-images.githubusercontent.com/3859393/236592189-7376d33b-0f7f-4a0b-b900-8b1892a144c5.png)
