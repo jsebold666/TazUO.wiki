@@ -4,12 +4,15 @@ We will slowly be incorporating the ability to use custom fonts *in select gumps
 Fonts will be placed under `TazUO/Fonts/`  
 
 # Journal
+`Options -> TazUO -> Journal`  
 ![image](https://user-images.githubusercontent.com/3859393/235991315-33f6e0b8-4650-480f-a140-0fba769a3105.png)  
 ![image](https://user-images.githubusercontent.com/3859393/236592216-bc85ccd7-0c0c-4a02-9e7e-eb1383ff5e72.png)
 
 
 # Tooltips
+`Options -> TazUO -> Tooltips`  
 Tooltips will be available soon
 
 # On screen "System messages"
+`Options -> TazUO -> Misc`  
 ![image](https://user-images.githubusercontent.com/3859393/236592189-7376d33b-0f7f-4a0b-b900-8b1892a144c5.png)
