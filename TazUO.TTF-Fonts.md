@@ -17,5 +17,5 @@ Tooltips will be available soon
 ![image](https://user-images.githubusercontent.com/3859393/236592189-7376d33b-0f7f-4a0b-b900-8b1892a144c5.png)
 
 # Overhead text
-`Options -> TazUO -> Mobiles`
+`Options -> TazUO -> Mobiles`  
 ![image](https://user-images.githubusercontent.com/3859393/236652229-cd81c89e-68eb-47c4-85bc-aea675dbb1f4.png)
