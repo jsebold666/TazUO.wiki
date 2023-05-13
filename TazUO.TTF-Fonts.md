@@ -10,7 +10,7 @@ Fonts will be placed under `TazUO/Fonts/`
 
 # Tooltips
 `Options -> TazUO -> Tooltips`  
-Tooltips will be available soon
+![image](https://github.com/bittiez/ClassicUO/assets/3859393/a792cb67-fde6-4207-ba07-6cf84f6f1c21)
 
 # On screen "System messages"
 `Options -> TazUO -> Misc`  
