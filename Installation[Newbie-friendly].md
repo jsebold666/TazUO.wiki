@@ -48,12 +48,14 @@ Your finished directory should look something like this(with a few more files th
 
 <details>
 <summary>Editing settings.json</summary>
+
 1. Open your TazUO folder
+
 ```
-    If you used the updater, open the TUO folder inside your TazUO folder.
+If you used the updater, open the TUO folder inside your TazUO folder.
 ```
 
-2. Locate and open `settings.json`, you can use notepad or notepad++
+2. Locate and open `settings.json`, you can use notepad or notepad++.
 
 3. Editing important settings  
 3.1 Shard ip and port  
@@ -68,7 +70,34 @@ Your finished directory should look something like this(with a few more files th
 ```json
   "ultimaonlinedirectory": "C:\\Program Files (x86)\\Electronic Arts\\Ultima Online Classic",
 ```
+
+<details>
+<summary>Are you planning on using an assistant such as Razor Enhanced or Classic Assist?</summary>
+
+In the TazUO folder go to data. In that folder should be a folder named plugins. Drop your preferred client assistant, ex Razor Enhanced. 
+
+**Find and locate this line**
+```json
+  "plugins": [
+  ]
+```
+
+**If you are using Razor Enhanced**
+```json
+  "plugins": [
+    "Razor\\RazorEnhanced.exe"
+  ]
+```
+
+**If you are using Classic Assist**
+```json
+  "plugins": [
+    "ClassicAssist\\ClassicAssist.dll"
+  ]
+```
 </details>
+</details>
+
 
 ***
 
