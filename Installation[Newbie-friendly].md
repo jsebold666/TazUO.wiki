@@ -22,7 +22,7 @@ You will still need to follow one of the following instructions if you use the u
 
 3. Unzip the `ClassicUO.zip` file you downloaded in `step 1` into the folder you created in `step 2`
 
-3. Copy your old `settings.json` and `/Data/` folder from your **old CUO** install into your new directory
+4. Copy your old `settings.json` and `/Data/` folder from your **old CUO** install into your new directory
 ```
        These can usually be found under ClassicUO/ClassicUO/
             You can right click the ClassicUO shortcut on your desktop and hit "Open file location" for easier access.
@@ -32,7 +32,7 @@ You will still need to follow one of the following instructions if you use the u
        You can skip this step(3) if you don't want your old settings and profiles(macros/gumps/spell bars/etc) copied over.
 ```  
 
-4. Run ClassicUO.exe in your new directory!
+5. Run ClassicUO.exe in your new directory!
 
 
 Your finished directory should look something like this(with a few more files than this):
