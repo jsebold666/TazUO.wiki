@@ -1,0 +1,18 @@
+# Tooltip Overrides
+This feature allows you to customize your tooltips exactly how you'd like to see them.
+
+![image](https://github.com/bittiez/ClassicUO/assets/3859393/0bf60f31-94f1-432a-9eb6-c326053e9f67)
+
+# Tooltip menu
+Accessed via `Options -> TazUO -> Tooltips -> Tooltip override settings`
+
+A little explanation of the menu:  
+The first text box is the search text, properties containing this text will be replace with the second text box  
+The second box can use the following commands: 
+  `/c[red]` or `/c[#ffffff]` to set the color, and `/cd` to return to normal.  
+{1} will insert the first number found in the property and {2} will insert the second.  
+
+
+The next few boxes are for min and max values (for properties with numbers like Weapon Damage 10 - 15).
+
+The final drop down box is to match specific item layers (If you wanted to set up one Mana increase for armor, and one for jewely for example)
