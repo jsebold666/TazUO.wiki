@@ -15,4 +15,7 @@ The second box can use the following commands:
 
 The next few boxes are for min and max values (for properties with numbers like Weapon Damage 10 - 15).
 
-The final drop down box is to match specific item layers (If you wanted to set up one Mana increase for armor, and one for jewely for example)
+The final drop down box is to match specific item layers (If you wanted to set up one Mana increase for armor, and one for jewelry for example)
+
+
+ℹ️ The textboxes don't work very well with long texts, it's recommended to edit your text outside and paste it into the box if there's not enough space in the box.
