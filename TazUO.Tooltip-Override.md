@@ -8,9 +8,12 @@ Accessed via `Options -> TazUO -> Tooltips -> Tooltip override settings`
 
 A little explanation of the menu:  
 The first text box is the search text, properties containing this text will be replace with the second text box  
-The second box can use the following commands: 
-  `/c[red]` or `/c[#ffffff]` to set the color, and `/cd` to return to normal.  
-{1} will insert the first number found in the property and {2} will insert the second.  
+The second box can use the following commands:  
+  `/c[red]` or `/c[#ffffff]` to set the color  
+  `/cd` to return to normal.  
+  `\n` will add a blank line  
+  `{1}` will insert the first number found in the property  
+  `{2}` will insert the second number.  
 
 
 The next few boxes are for min and max values (for properties with numbers like Weapon Damage 10 - 15).
