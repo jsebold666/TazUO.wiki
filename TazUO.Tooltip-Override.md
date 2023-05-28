@@ -19,3 +19,5 @@ The final drop down box is to match specific item layers (If you wanted to set u
 
 
 ℹ️ The textboxes don't work very well with long texts, it's recommended to edit your text outside and paste it into the box if there's not enough space in the box.
+
+ℹ️ Properties and overrides are processed from top to bottom, so for certain things like Spell Damage Increase and Damage Increase you would want Spell Damage Increase *higher* on your list than Damage Increase.
