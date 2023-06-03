@@ -19,3 +19,12 @@ Fonts will be placed under `TazUO/Fonts/`
 # Overhead text
 `Options -> TazUO -> Mobiles`  
 ![image](https://user-images.githubusercontent.com/3859393/236652229-cd81c89e-68eb-47c4-85bc-aea675dbb1f4.png)
+
+
+# Errors
+If you are getting crashes after trying out different fonts it appears some fonts can cause errors if they aren't designed properly. If your crash logs are showing this error:  
+```
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at System.Text.StringBuilder.get_Chars(Int32 index)
+```  
+Try using a font validator, or switching fonts.
