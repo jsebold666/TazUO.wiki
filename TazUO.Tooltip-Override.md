@@ -13,7 +13,8 @@ The second box can use the following commands:
   `/cd` to return to normal color.  
   `/n` will add a blank line  
   `{1}` will insert the first number found in the property  
-  `{2}` will insert the second number.  
+  `{2}` will insert the second number  
+  `{3}` will insert the original property line  
 
 
 The next few boxes are for min and max values (for properties with numbers like Weapon Damage 10 - 15).
