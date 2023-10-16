@@ -27,3 +27,13 @@ Save file for tile markers is located under `Data/Profiles/` and is client-wide,
 ### `-marktile -r x y` Remove the marked tile at the specific coords on your current map  
 
 ### `-marktile -r x y mapindex` Remove the marked tile at the specific coords on the specific map index(map #, not name) 
+
+## Map index numbers  
+The standard map index numbers are:  
+0 = Tram  
+1 = Fel  
+2 = Ilshenar  
+3 = Malas  
+4 = Tokunu  
+5 = Ter Mur  
+6 = Eodon  
