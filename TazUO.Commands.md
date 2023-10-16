@@ -17,7 +17,8 @@ You can type `-skill remove t` to use the remove trap skill, this will match the
 
 ### `-marktile x y mapindex hue` Will mark the tile at x, y with the specified hue on the specified map(map #, not map name)
 
-### How to remove a marked tile  
-Use any of the above commands with -r added as the **first** argument(They still need a hue number to work, but it doesn't need to match)  
-For example: `-marktile -r 988 1000 0` will remove the marked tile at 988, 1000 and your current map (hue number does not matter)  
-`-marktile -r` will remove the marked tile at your current location
+## How to remove a marked tile  
+### `-marktile -r` Remove the marked tile where you are standing  
+
+### `-marktile -r x y` Remove the marked tile at the specific coords on your current map  
+
