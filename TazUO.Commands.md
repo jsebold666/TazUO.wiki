@@ -11,6 +11,7 @@ You can type `-skill remove t` to use the remove trap skill, this will match the
 ## `-marktile`
 ![image](https://github.com/bittiez/TazUO/assets/3859393/d4e6861f-ea66-44a6-a799-cba3dc8af93f)  
 Hue specific tiles for any reason you may want, mining, mark traps, rune locations?  
+Save file for tile markers is located under `Data/Profiles/` and is client-wide, so any account/character you mark tiles on will show up for all characters/accounts under that TUO installation.
 
 ### `-marktile` With no arguments will mark the tile at your feet with hue 32
 
