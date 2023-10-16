@@ -9,6 +9,9 @@ You can type `-skill remove t` to use the remove trap skill, this will match the
 
 
 ## `-marktile`
+![image](https://github.com/bittiez/TazUO/assets/3859393/d4e6861f-ea66-44a6-a799-cba3dc8af93f)  
+Hue specific tiles for any reason you may want, mining, mark traps, rune locations?  
+
 ### `-marktile` With no arguments will mark the tile at your feet with hue 32
 
 ### `-marktile hue` Will mark the tile at your feet with the specified hue
@@ -22,3 +25,4 @@ You can type `-skill remove t` to use the remove trap skill, this will match the
 
 ### `-marktile -r x y` Remove the marked tile at the specific coords on your current map  
 
+### `-marktile -r x y mapindex` Remove the marked tile at the specific coords on the specific map index(map #, not name) 
