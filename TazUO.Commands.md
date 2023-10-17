@@ -30,8 +30,8 @@ Save file for tile markers is located under `Data/Profiles/` and is client-wide,
 
 ## Map index numbers  
 The standard map index numbers are:  
-0 = Tram  
-1 = Fel  
+0 = Fel  
+1 = Tram  
 2 = Ilshenar  
 3 = Malas  
 4 = Tokunu  
