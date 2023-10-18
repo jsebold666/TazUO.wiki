@@ -8,6 +8,7 @@ The main reason for this version of ClassicUO!
 * [Visual Customization](#Visual-Customization)
 * [Item Comparisons](#Item-Comparisons)
 * [Quick move](#Quick-move)
+* [Easy sorting](#easy-sorting)
 * Can toggle off if you like the old containers more (Options -> Containers)
 * Target the background of the gump to target the corpse or container
 * More small QOL features not listed here
@@ -74,6 +75,15 @@ Press `Ctrl` while hovering over an item to enable!
 ![GIF](https://user-images.githubusercontent.com/3859393/230727146-0dbab54b-20d9-46e0-912f-72d07898e679.gif)
 
 Quickly select (by `Alt + Left Click`) items in grid containers to move multiple items to another container
+
+
+### Easy Sorting
+
+***
+![image](https://github.com/bittiez/TazUO/assets/3859393/c855d534-ea1f-44b0-b159-d8021e8e4ed9)
+
+Easy container sorting at the click of a button, or toggle it on for always-on sorting.
+
 
 # Screenshots
 
