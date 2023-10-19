@@ -1,4 +1,4 @@
-#Info Bar
+# Info Bar  
 TazUO has added the option to use graphics in place of text for your info bar:  
 ![image](https://github.com/bittiez/ClassicUO/assets/3859393/1a56ce4a-9031-4340-a0f8-289b8e918da1)
 
