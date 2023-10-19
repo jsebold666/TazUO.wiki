@@ -1,5 +1,5 @@
 # Server Owners
-
+ℹ️ This is aimed towards ServUO  
 Hey there server owner, if you are interested in utilizing the Global Chat tab of the journal without breaking your current global chat system I would like to introduce you to the chat packet, it's a very easy modification of your current global chat system( usually used with `[c` ).
 
 Most chat systems today use a simple `mobile.SendMessage(FormattedMessageString)`, but that can be swapped out for some iteration of this:  
