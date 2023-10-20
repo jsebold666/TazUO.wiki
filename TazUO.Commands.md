@@ -28,7 +28,7 @@ Save file for tile markers is located under `Data/Profiles/` and is client-wide,
 
 ### `-marktile -r x y mapindex` Remove the marked tile at the specific coords on the specific map index(map #, not name) 
 
-## Map index numbers  
+### Map index numbers  
 The standard map index numbers are:  
 0 = Fel  
 1 = Tram  
@@ -37,3 +37,11 @@ The standard map index numbers are:
 4 = Tokunu  
 5 = Ter Mur  
 6 = Eodon  
+
+## `-radius`
+![image](https://github.com/bittiez/TazUO/assets/3859393/d6588a4b-793d-4b25-ab2d-3e239eabac68)  
+### `-radius` will enable/disable showing the radius
+
+### `-radius distance` will set the distance from the character desired
+
+### `-radius distance hue` will set the distance and hue of the indicator
