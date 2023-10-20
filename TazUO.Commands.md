@@ -45,3 +45,6 @@ The standard map index numbers are:
 ### `-radius distance` will set the distance from the character desired
 
 ### `-radius distance hue` will set the distance and hue of the indicator
+
+## `-colorpicker`  
+Bring up a gump to browse all hues available in your uo install.
