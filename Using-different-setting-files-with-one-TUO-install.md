@@ -1,7 +1,7 @@
 # Launch Arguments  
 This is a simple guide to teach you how you can run different settings files with one TUO install
 
-❓ **Could you explain that like I'm 5?  **
+❓ **Could you explain that like I'm 5?**  
 If you play with different clients(multiple servers), or run multiple accounts on the same server you can make a simple shortcut to open that specific client, or to have that account/password pre-typed in when you run TUO from a specific shortcut.
 
 ## Instructions
