@@ -15,6 +15,4 @@
 ![image](https://github.com/bittiez/ClassicUO/assets/3859393/c2c4ee71-6701-4ca6-b9f2-03b87f66dfe9)
 
 ## Settings
-Font settings in `Options->Fonts` are applied to the journal  
-
-You can adjust the journal opacity, background color, and choice of gump style under `Options->General`
+You can adjust the journal opacity, background color, and choice of gump style under `Options->TazUO->Journal`
