@@ -3,6 +3,8 @@
 We've added a customizable spell indicator system with the following options, configured per spell:  
 [Range](#Range-indicator) - [Size/area indicator](#Spell-size-indicator) - [Casting time indicator](#Casting-time-indicator)
 
+ℹ️ As always I recommend https://jsoneditoronline.org for editing json files.
+
 ## Features
 ### Range indicator
 ![Animation](https://github.com/bittiez/TazUO/assets/3859393/181684e7-76ca-4ca7-bc3f-78d5139a11d5)  
