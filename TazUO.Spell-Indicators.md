@@ -10,11 +10,32 @@ Color and size can be configured via `CastRange` and `Hue` properties
 
 ### Spell size indicator
 ![Animation1](https://github.com/bittiez/TazUO/assets/3859393/91d5dc7b-e1a4-44a8-9c6e-5fafbd1d22c3)  
-Color and size can be configured via `CursorSize` and `CursorHue` properties  
+Color and size can be configured via `CursorSize`, `CursorHue`, and `IsLinear` properties  
 
 ### Casting time indicator  
 ![Animation](https://github.com/bittiez/TazUO/assets/3859393/2b99717c-ee0d-4e22-ba96-5ed5c6189499)  
 Casting time can be configured via `CastTime` property in seconds
 
 ## Setup
-After logging in once a new file will be created and populated with all spells, _**unconfigured**_ in `Data/Profiles/SpellVisualRange.json`
+After logging in once a new file will be created and populated with all spells, _**unconfigured**_ in `Data/Profiles/SpellVisualRange.json`  
+ℹ️ You can remove any spells not desired.  
+ℹ️ Range, Size and Cast time can be set to 0 if you want to disable any single feature of a specific spell.  
+ℹ️ All spells are triggered from `PowerWords`, if those are set up wrong the spell will not trigger correctly.  
+
+### Example spell configuration
+```json
+{
+  "ID": 24,
+  "Name": "Wall of Stone",
+  "PowerWords": "In Sanct Ylem",
+  "CursorSize": 1,
+  "CastRange": 0,
+  "Hue": 32,
+  "CursorHue": 10,
+  "MaxDuration": 10,
+  "IsLinear": true,
+  "CastTime": 1.5
+}
+```
+This config will create a linear area where your cursor is, based on the direction of your cursor with a `CursorSize` of 1, meaning 1 tile away from the cursor tile so this will show a line that is 3 tiles in length.  
+It's `CastRange` is set to 0 so we won't see a range indicator, and it's `CastTime` is 1.5 so it will show a progress bar for 1.5 seconds or until a target appears after casting.
