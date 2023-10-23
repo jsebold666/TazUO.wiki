@@ -26,6 +26,10 @@ After logging in once a new file will be created and populated with all spells, 
 ℹ️ Range, Size and Cast time can be set to 0 if you want to disable any single feature of a specific spell.  
 ℹ️ All spells are triggered from `PowerWords`, if those are set up wrong the spell will not trigger correctly.  
 
+Open this file using a good JSON editor like https://jsoneditoronline.org and go to town!
+
+If you want a good starting point make sure to check out [this version](https://gist.github.com/bittiez/c70ddcb58fc59f74a0c4d2c5b4fc6478)
+
 ### Example spell configuration
 ```json
 {
@@ -38,7 +42,8 @@ After logging in once a new file will be created and populated with all spells, 
   "CursorHue": 10,
   "MaxDuration": 10,
   "IsLinear": true,
-  "CastTime": 1.5
+  "CastTime": 1.5,
+  "ShowCastRangeDuringCasting": false
 }
 ```
 This config will create a linear area where your cursor is, based on the direction of your cursor with a `CursorSize` of 2, meaning 1 (Cursor tile + 1 = 2) tile away from the cursor tile so this will show a line that is 3 tiles in length.  
