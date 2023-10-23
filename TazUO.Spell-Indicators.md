@@ -1,9 +1,11 @@
 # Spell Indicators
-ℹ️ Version 3.9.0 and uprequired.  
+ℹ️ Version 3.9.0 and up required.  
 We've added a customizable spell indicator system with the following options, configured per spell:  
 [Range](#Range-indicator) - [Size/area indicator](#Spell-size-indicator) - [Casting time indicator](#Casting-time-indicator)
 
-ℹ️ As always I recommend https://jsoneditoronline.org for editing json files.
+ℹ️ As always I recommend https://jsoneditoronline.org for editing json files.  
+
+ℹ️ A general version of all spells will be maintained [here](https://gist.github.com/bittiez/c70ddcb58fc59f74a0c4d2c5b4fc6478)
 
 ## Features
 ### Range indicator
