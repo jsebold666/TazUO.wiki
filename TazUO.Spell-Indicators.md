@@ -16,4 +16,5 @@ Color and size can be configured via `CursorSize` and `CursorHue` properties
 ![Animation](https://github.com/bittiez/TazUO/assets/3859393/2b99717c-ee0d-4e22-ba96-5ed5c6189499)  
 Casting time can be configured via `CastTime` property in seconds
 
-
+## Setup
+After logging in once a new file will be created and populated with all spells, _**unconfigured**_ in `Data/Profiles/SpellVisualRange.json`
