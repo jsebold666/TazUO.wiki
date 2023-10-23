@@ -49,3 +49,14 @@ If you want a good starting point make sure to check out [this version](https://
 This config will create a linear area where your cursor is, based on the direction of your cursor with a `CursorSize` of 2, meaning 1 (Cursor tile + 1 = 2) tile away from the cursor tile so this will show a line that is 3 tiles in length.  
 
 It's `CastRange` is set to 0 so we won't see a range indicator, and it's `CastTime` is 1.5 so it will show a progress bar for 1.5 seconds or until a target appears after casting.
+
+## Detailed spell config breakdown
+`ID` -> This is the spell ID built into CUO, it isn't technically used here anymore other than sorting.  
+`Name` -> This is the name of the spell, only included for easier identification while editing.  
+`PowerWords` -> These are **vital** and must match what your server sends exactly. You can use this for servers with custom spells. Power words are how this system identifies casting as the client doesn't really know when you are casting.  
+`CursorSize` -> This is the side of the indicator that appears where your cursor is. If `IsLinear` is true it will be a line at your cursor this many tiles away from the cursor. Otherwise it will be a square radius this many tiles away from the cursor.  
+`CastRange` -> This is a square radius around the player, it shows up when you get a Target **after** casting, unless `ShowCastRangeDuringCasting` is true, then it will show *while* you are actively casting.  
+`Hue` -> The color of the `CastRange`.  
+`CursorHue` -> The color of the `CursorSize`.  
+`MaxDuration` -> The time, in seconds, that all indicators will disappear if, for whatever reason, the system does not register that the spell was cast or canceled.  
+`CastTime` -> The time, in seconds, to display the cast progress bar to indicate how much time left until the spell is cast.
