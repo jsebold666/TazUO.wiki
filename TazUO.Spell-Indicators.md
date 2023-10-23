@@ -38,4 +38,5 @@ After logging in once a new file will be created and populated with all spells, 
 }
 ```
 This config will create a linear area where your cursor is, based on the direction of your cursor with a `CursorSize` of 1, meaning 1 tile away from the cursor tile so this will show a line that is 3 tiles in length.  
+
 It's `CastRange` is set to 0 so we won't see a range indicator, and it's `CastTime` is 1.5 so it will show a progress bar for 1.5 seconds or until a target appears after casting.
