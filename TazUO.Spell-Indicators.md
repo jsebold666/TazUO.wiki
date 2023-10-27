@@ -20,6 +20,11 @@ Color and size can be configured via `CursorSize`, `CursorHue`, and `IsLinear` p
 ![Animation](https://github.com/bittiez/TazUO/assets/3859393/2b99717c-ee0d-4e22-ba96-5ed5c6189499)  
 Casting time can be configured via `CastTime` property in seconds
 
+## Options
+![image](https://github.com/bittiez/TazUO/assets/3859393/930f5fe1-1508-4bac-b1fb-417d4659bd3c)  
+From `Options->TazUO->Misc` you can enable to disable this system, and download external configs(provided by friends or your server, or our shared one over [here](https://gist.github.com/bittiez/c70ddcb58fc59f74a0c4d2c5b4fc6478/raw/5b10d928c53d0cc02c61b639896ef69a9ef376d0/SpellVisualRange.json)  
+⚠️ Make sure when using the download option you **1.** Fully trust the source of your file and **2.** Use a link that only returns the pure json text
+
 ## Setup
 After logging in once a new file will be created and populated with all spells, _**unconfigured**_ in `Data/Profiles/SpellVisualRange.json`  
 ℹ️ You can remove any spells not desired.  
