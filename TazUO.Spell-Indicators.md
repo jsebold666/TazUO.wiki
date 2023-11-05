@@ -33,7 +33,9 @@ After logging in once a new file will be created and populated with all spells, 
 
 Open this file using a good JSON editor like https://jsoneditoronline.org and go to town!
 
-If you want a good starting point make sure to check out [this version](https://gist.github.com/bittiez/c70ddcb58fc59f74a0c4d2c5b4fc6478)
+💯 If you want a good starting point make sure to check out [this version](https://gist.github.com/bittiez/c70ddcb58fc59f74a0c4d2c5b4fc6478)
+
+ℹ️ You can also place a `SpellVisualRange.json` inside individual character folders to override the global one. (`/Data/Profiles/Account/Server/Char/SpellVisualRange.json`)
 
 ### Example spell configuration
 ```json
