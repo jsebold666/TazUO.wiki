@@ -2,7 +2,7 @@
 ## Features
 * Easier to read
 * Resizable
-* Has tabs for different message types
+* Has customizable(v3.11+) tabs for different message types
 * Customize background color and opacity
 * Can be anchored to world map or grid containers
 * Can adjust max journal entries from 200-2000 as desired.
