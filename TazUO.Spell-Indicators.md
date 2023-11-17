@@ -1,5 +1,5 @@
 # Spell Indicators
-ℹ️ Version 3.9.0 and up required.  
+ℹ️ Version 3.9.0 and up required.  ℹ️ Version 3.13.0 and up required for certain features  
 We've added a customizable spell indicator system with the following options, configured per spell:  
 [Range](#Range-indicator) - [Size/area indicator](#Spell-size-indicator) - [Casting time indicator](#Casting-time-indicator)
 
@@ -50,7 +50,8 @@ Open this file using a good JSON editor like https://jsoneditoronline.org and go
   "MaxDuration": 10,
   "IsLinear": true,
   "CastTime": 1.5,
-  "ShowCastRangeDuringCasting": false
+  "ShowCastRangeDuringCasting": false,
+  "FreezeCharacterWhileCasting": false
 }
 ```
 This config will create a linear area where your cursor is, based on the direction of your cursor with a `CursorSize` of 2, meaning 1 (Cursor tile + 1 = 2) tile away from the cursor tile so this will show a line that is 3 tiles in length.  
@@ -66,4 +67,5 @@ It's `CastRange` is set to 0 so we won't see a range indicator, and it's `CastTi
 `Hue` -> The color of the `CastRange`.  
 `CursorHue` -> The color of the `CursorSize`.  
 `MaxDuration` -> The time, in seconds, that all indicators will disappear if, for whatever reason, the system does not register that the spell was cast or canceled.  
-`CastTime` -> The time, in seconds, to display the cast progress bar to indicate how much time left until the spell is cast.
+`CastTime` -> The time, in seconds, to display the cast progress bar to indicate how much time left until the spell is cast.  
+`FreezeCharacterWhileCasting` -> Freeze your character while casting
