@@ -21,7 +21,7 @@ For the next step you may have issues if you don't run this first: `git config -
 `sudo apt-get install dotnet-sdk-6.0` <-- Install dotnet  
 
 
-`dotnet builld -c Release`  
+`dotnet build -c Release`  
 
 
 `dotnet publish -c Release`  
