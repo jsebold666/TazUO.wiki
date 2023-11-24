@@ -5,7 +5,6 @@
 ## This guide was done using Ubuntu, you may need to change a few commands depending on your OS
 
 ### Install gh && Clone TazUO
-ℹ️ This method will require a [GitHub](https://github.com/) account  
 
 `sudo apt-get install git` <-- Install git  
 
