@@ -37,6 +37,7 @@ Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml
 `size` Font size  
 `font` Name of the font(**Must be installed in your fonts folder of TazUO**)  
 `hue` Hue for the font  
+`updates` true/false weather or not this needs to be updated, only use this when necessary to keep resource usage down.
 
 ## Colorbox `<colorbox>` accepts the following
 `hue` Hue for the color  
