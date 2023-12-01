@@ -1,0 +1,47 @@
+# We've added the ability for you to create your own custom gumps via XML
+ℹ️ v3.15.0 and up required.  
+
+This feature will expand over time, it is not finished.
+
+## Instructions
+Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml`  
+
+## Example gump
+![image](https://github.com/bittiez/TazUO/assets/3859393/ce253df9-c65b-4607-a6ec-62b67b06a44b)  
+
+```xml
+<?xml version="1.0"?>
+<gump>
+	<colorbox hue="1" width="400" height="200" alpha="0.65"/>
+	<colorbox hue="32" width="400" height="20" alpha="0.65"/>
+	<text x="15" y="2" hue="0">XML Gump</text>
+	<text x="15" y="22" hue="32">With some more text for an example</text>
+	<image id="9819" hue="0" x="10" y="50"/>
+</gump>
+```
+
+# Options
+## All elements accept the following attributes
+ℹ️ Text element is the only exception here, it does not have all of these applied  
+`x` Left position  
+`y` Top position  
+`width` Width of the element  
+`height` Height of the element  
+`acceptmouseinput` true/false (false will act like mouse pass through to whatever is behind it)  
+`canmove` true/false (If false, dragging on this element will not move the gump as a whole)  
+
+## Text `<text>` tag accepts the following attributes  
+`x` Left position  
+`y` Top position  
+`width` Width of the element  
+`size` Font size  
+`font` Name of the font(**Must be installed in your fonts folder of TazUO**)  
+`hue` Hue for the font  
+
+## Colorbox `<colorbox>` accepts the following
+`hue` Hue for the color  
+`alpha` Transparency from 0-1 (0.5 is 50% transparency)  
+
+## Image `<image>` accepts the following
+`id` The graphic id, you can get this from UOFiddler or similar programs  
+`hue` The hue for the image(0 is original hue)  
