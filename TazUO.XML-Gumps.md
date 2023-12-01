@@ -39,6 +39,24 @@ Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml
 `hue` Hue for the font  
 `updates` true/false weather or not this needs to be updated, only use this when necessary to keep resource usage down.
 
+### Text options
+The following can be used inside your text, for example: `Hits {hp}/{maxhp}`  
+`{charname}`  
+`{hp}` `{maxhp}`  
+`{mana}` `{maxmana}`  
+`{stam}` `{maxstam}`  
+`{weight}` `{maxweight}`  
+`{str}` `{dex}` `{int}`  
+`{damagemin}` `{damagemax}`  
+`{hci}` `{di}` `{ssi}` `{defchance}`  
+`{sdi}` `{fc}` `{fcr}` `{lmc}` `{lrc}`  
+`{phyres}` `{phyresmax}` `{fireres}` `{fireresmax}`  
+`{coldres}` `{coldresmax}` `{poisonres}` `{poisonresmax}`  
+`{energyres}` `{energyresmax}`  
+`{maxstats}` `{luck}` `{gold}`  
+`{pets}` `{petsmax}`   
+
+
 ## Colorbox `<colorbox>` accepts the following
 `hue` Hue for the color  
 `alpha` Transparency from 0-1 (0.5 is 50% transparency)  
