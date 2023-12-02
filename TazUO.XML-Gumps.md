@@ -40,7 +40,8 @@ Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml
 `size` Font size  
 `font` Name of the font(**Must be installed in your fonts folder of TazUO**)  
 `hue` Hue for the font  
-`updates` true/false weather or not this needs to be updated, only use this when necessary to keep resource usage down.
+`updates` true/false weather or not this needs to be updated, only use this when necessary to keep resource usage down.  
+`align` left/center/right  
 
 ### Text options
 The following can be used inside your text, for example: `Hits {hp}/{maxhp}`  
