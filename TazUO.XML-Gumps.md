@@ -109,4 +109,16 @@ The control tag can be used with child tags, the child tag positions will be **r
 		<colorbox hue="99" width="10" height="10" alpha="0.65"/>
 		<text y="11" hue="981" width="100">This is an example of items positioning being relative to the control it is inside of</text>
 	</control>
+```  
+
+## Simple border `<simple_border>`
+`hue` -> The color of the border  
+![image](https://github.com/bittiez/TazUO/assets/3859393/ab77974a-eb05-42bd-9dc9-4e9f81bd4f82)  
+
+```xml
+	<control x="300" y="50">
+		<simple_border x="-1" y="-1" width="100" height="150" hue="981"/>
+		<colorbox hue="99" width="10" height="10" alpha="0.65"/>
+		<text y="11" hue="981" width="100">This is an example of items positioning being relative to the control it is inside of</text>
+	</control>
 ```
