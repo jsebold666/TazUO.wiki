@@ -11,12 +11,15 @@ Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml
 
 ```xml
 <?xml version="1.0"?>
-<gump>
+<gump x="100" y="100">
 	<colorbox hue="1" width="400" height="200" alpha="0.65"/>
 	<colorbox hue="32" width="400" height="20" alpha="0.65"/>
 	<text x="15" y="2" hue="0">XML Gump</text>
 	<text x="15" y="22" hue="32">With some more text for an example</text>
-	<image id="9819" hue="0" x="10" y="50"/>
+	<text x="15" y="35" hue="35" updates="true">{charname} has /c[green]{hp}/cd hits!</text>
+	<image id="9819" hue="0" x="20" y="120"/>
+	<image_progress_bar background_image="40" foreground_image="41" value="{hp}" max_value="{maxhp}" x="15" y="57" updates="true"/>
+	<color_progress_bar background_hue="32" foreground_hue="60" width="100" height="20" value="{hp}" max_value="{maxhp}" x="15" y="77" updates="true"/>
 </gump>
 ```
 
