@@ -98,5 +98,15 @@ An example:
 ```xml
 <color_progress_bar background_hue="32" foreground_hue="60" width="100" height="20" value="{hp}" max_value="{maxhp}" x="15" y="77" updates="true"/>
 ```  
-![image](https://github.com/bittiez/TazUO/assets/3859393/0a9ee6dc-d661-4b8c-9f18-89ef31ad0411)
+![image](https://github.com/bittiez/TazUO/assets/3859393/0a9ee6dc-d661-4b8c-9f18-89ef31ad0411)  
 
+## Control tag `<control>`  
+The control tag can be used with child tags, the child tag positions will be **relative** to the control's position.  
+![image](https://github.com/bittiez/TazUO/assets/3859393/c8bf9ffc-a02e-4bd8-9afc-a4a81b6fe1f5)  
+
+```xml
+	<control x="300" y="50">
+		<colorbox hue="99" width="10" height="10" alpha="0.65"/>
+		<text y="11" hue="981" width="100">This is an example of items positioning being relative to the control it is inside of</text>
+	</control>
+```
