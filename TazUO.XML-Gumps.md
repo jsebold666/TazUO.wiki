@@ -48,7 +48,7 @@ The following can be used inside your text, for example: `Hits {hp}/{maxhp}`
 `{weight}` `{maxweight}`  
 `{str}` `{dex}` `{int}`  
 `{damagemin}` `{damagemax}`  
-`{hci}` `{di}` `{ssi}` `{defchance}`  
+`{hci}` `{di}` `{ssi}` `{defchance}` `{defchancemax}`  
 `{sdi}` `{fc}` `{fcr}` `{lmc}` `{lrc}`  
 `{phyres}` `{phyresmax}` `{fireres}` `{fireresmax}`  
 `{coldres}` `{coldresmax}` `{poisonres}` `{poisonresmax}`  
