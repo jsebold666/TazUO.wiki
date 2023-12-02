@@ -75,6 +75,19 @@ The following can be used inside your text, for example: `Hits {hp}/{maxhp}`
 `updates` true/false If you want the progress bar to update if you expect the value to change  
 An example:
 ```xml
-	<image_progress_bar background_image="40" foreground_image="41" value="{hp}" max_value="{maxhp}" x="15" y="57" updates="true"/>
+<image_progress_bar background_image="40" foreground_image="41" value="{hp}" max_value="{maxhp}" x="15" y="57" updates="true"/>
 ```
 ![Animation](https://github.com/bittiez/TazUO/assets/3859393/cc2ed0a0-c7a1-4cca-9806-3d2d81b3444a)
+
+## Color progress bars `<color_progress_bar>` accepts the following
+`background_hue`  
+`foreground_hue`  
+`value` The current value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
+`max_value` The max value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
+`updates` true/false If you want the progress bar to update if you expect the value to change  
+An example:
+```xml
+<color_progress_bar background_hue="32" foreground_hue="60" width="100" height="20" value="{hp}" max_value="{maxhp}" x="15" y="77" updates="true"/>
+```  
+![image](https://github.com/bittiez/TazUO/assets/3859393/0a9ee6dc-d661-4b8c-9f18-89ef31ad0411)
+
