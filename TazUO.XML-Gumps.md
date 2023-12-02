@@ -67,6 +67,12 @@ The following can be used inside your text, for example: `Hits {hp}/{maxhp}`
 ## Image `<image>` accepts the following
 `id` The graphic id, you can get this from UOFiddler or similar programs  
 `hue` The hue for the image(0 is original hue)  
+`rect` To only use a rectangle area of a graphic `rect="x;y;width;height"`  
+For example:  
+```xml
+<image id="40251" hue="0" x="70" y="120" rect="0;0;25;25"/>
+<image id="9819" hue="0" x="20" y="120"/>
+```  
 
 ## Image progress bars `<image_progress_bar>` accepts the following
 `background_image` The background image of the progress bar  
