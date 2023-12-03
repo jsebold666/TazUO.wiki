@@ -139,3 +139,12 @@ An example to run a macro named f12:
 	</control>
 ```
 
+## Macro buttons `<macro_button_graphic>`
+`id` && `id_hover` -> Graphic id numbers  
+`hue` && `hue_hover`  
+`alpha`  Opacity, 0-1  
+`macro` The name of the macro to run  
+![Animation](https://github.com/bittiez/TazUO/assets/3859393/6bbdf057-0ed0-4fed-8b41-b9ee25318c00)  
+```xml
+<macro_button_graphic y="30" macro="f12" hue="0" hue_hover="32" id="251" id_hover="252"/>
+```
