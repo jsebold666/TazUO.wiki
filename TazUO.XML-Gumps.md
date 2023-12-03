@@ -123,3 +123,19 @@ The control tag can be used with child tags, the child tag positions will be **r
 		<text y="11" hue="981" width="100">This is an example of items positioning being relative to the control it is inside of</text>
 	</control>
 ```
+
+
+## Macro buttons `<macro_button_color>`
+`hue` -> Normal button hue  
+`hue_hover` -> Hue when mouse over  
+`alpha` -> Opacity, 0-1  
+`macro` -> The name of the macro to run  
+![Animation](https://github.com/bittiez/TazUO/assets/3859393/ff6c1ff1-e794-4483-b484-05be4b8b59f2)  
+An example to run a macro named f12:  
+```xml
+	<control x="200" y="50">
+		<macro_button_color macro="f12" width="100" height="20" hue="60" hue_hover="32"/>
+		<text hue="60">Macro button</text>
+	</control>
+```
+
