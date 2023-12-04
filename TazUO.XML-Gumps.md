@@ -24,6 +24,10 @@ Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml
 ```
 
 # Options
+## Root <gump> tag
+`x` `y`  
+`locked` true/false if the gump can be moved/closed. (There will be no way to close it if this is true other than logging out)  
+
 ## All elements accept the following attributes
 ℹ️ Text element is the only exception here, it does not have all of these applied  
 `x` Left position  
