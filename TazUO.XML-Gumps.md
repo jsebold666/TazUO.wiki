@@ -6,6 +6,8 @@ This feature will expand over time, it is not finished.
 ## Instructions
 Your xml files will go under `/TazUO/Data/XmlGumps/` and must be named `----.xml`  
 
+For auto opening specific gumps, `ctrl + click` them in the Xml Gump Menu that will appear in your top menu bar when you have gump files in the above directory.  
+
 ## Example gump
 ![image](https://github.com/bittiez/TazUO/assets/3859393/ce253df9-c65b-4607-a6ec-62b67b06a44b)  
 
