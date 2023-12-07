@@ -3,9 +3,11 @@
 ## Using our launcher/updater
 We have a simple updater/launcher that will keep your game up to date with TazUO, if you'd like to use this visit [TazUO.Updater-Launcher](https://github.com/bittiez/ClassicUO/wiki/TazUO.Updater-Launcher).
 
-You will still need to follow one of the following instructions if you use the updater/launcher (Only after the first installation).
+> [!TIP]
+> TazUO recommends using the above launcher. It is easier to install, easier to manage profiles, and easier to stay up to date.
 
 ***
+## Manual installation
 
 <details>
 <summary>Migrate from a CUO installation (Keep your settings and profile data) (Click here)</summary>  
