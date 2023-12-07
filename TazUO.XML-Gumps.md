@@ -101,6 +101,7 @@ An example:
 `value` The current value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
 `max_value` The max value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
 `updates` true/false If you want the progress bar to update if you expect the value to change  
+`direction` up/right the direction the bar should progress in  
 An example:
 ```xml
 <color_progress_bar background_hue="32" foreground_hue="60" width="100" height="20" value="{hp}" max_value="{maxhp}" x="15" y="77" updates="true"/>
