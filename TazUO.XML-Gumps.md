@@ -82,8 +82,8 @@ For example:
 ```  
 
 ## Image progress bars `<image_progress_bar>` accepts the following
-`background_image` The background image of the progress bar  
-`foreground_image` The foreground image of the progress bar  
+`image_background` The background image of the progress bar  
+`image_foreground` The foreground image of the progress bar  
 `background_hue`  
 `foreground_hue`  
 `value` The current value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
