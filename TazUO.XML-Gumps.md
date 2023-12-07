@@ -1,4 +1,5 @@
-# We've added the ability for you to create your own custom gumps via XML
+# XML Gumps
+We've added the ability for you to create your own custom gumps via XML  
 ℹ️ v3.15.0 and up required.  
 
 This feature will expand over time, it is not finished.
@@ -89,6 +90,7 @@ For example:
 `value` The current value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
 `max_value` The max value of the progress bar, can use any of the [Text Options](#text-options) or a plain number  
 `updates` true/false If you want the progress bar to update if you expect the value to change  
+`direction` up/right the direction the bar should progress in  
 An example:
 ```xml
 <image_progress_bar background_image="40" foreground_image="41" value="{hp}" max_value="{maxhp}" x="15" y="57" updates="true"/>
