@@ -1,0 +1,28 @@
+# Scripts
+Scripts is something TazUO ported over from ServUO where you can write C# scripts with access to many events and classes to alter the client without needing to create a fork and build your own version of TazUO.
+
+## Getting started
+- Using the latest Visual Studio Community Edition create a new project:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/21fab9e4-ddd8-4327-822d-2194ba45748b)  
+
+- Choose Class Library for a template:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/cd60a9e9-788e-4102-9543-65ded92acd19)  
+
+- Name it whatever you'd like and wherever you'd like. If it asks what `.net` version you can pick any version, we are going to manually change this after as VS doesn't support the version we are using for TUO.  
+
+- Now that you have your project open, double click the project in the solution explorer window here:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/f36d5493-f19d-4a38-93af-e27a08def974)  
+
+- Change the `targetframework` to `net4.7.2`:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/50eb6af9-5ea2-4e94-9836-81e8084b0257)  
+
+- Add TazUO(Still named ClassicUO.exe) as a reference by clicking `Project -> Add Project Reference`:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/217aa3ca-8b21-47a9-b32e-18bd4ef9eb98)  
+
+Start `grammin!
+
+## Notes
+The `public static void Configure()` method will be called right before the game is fully loaded, this is the best place to set up various configurations you may need to do.  
+
+The `public static void Initialize()` method will be called after the game is loaded, but right before it is started, so it is best to use this to set up event handlers or command registers. Don't try to make changes here as much of it may not be started yet.  
+You can use the OnConnected event to start up things as this is when the player is in game.
