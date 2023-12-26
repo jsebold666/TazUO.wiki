@@ -15,8 +15,8 @@ Scripts is something TazUO ported over from ServUO where you can write C# script
 - Now that you have your project open, double click the project in the solution explorer window here:  
 ![image](https://github.com/bittiez/TazUO/assets/3859393/f36d5493-f19d-4a38-93af-e27a08def974)  
 
-- Change the `targetframework` to `net4.7.2`:  
-![image](https://github.com/bittiez/TazUO/assets/3859393/50eb6af9-5ea2-4e94-9836-81e8084b0257)  
+- Change the `targetframework` to `net4.7.2` and also disable `implicitusings`:  
+![image](https://github.com/bittiez/TazUO/assets/3859393/d7206d92-d22b-4c46-a44d-8c8f923d9019)  
 
 - Add TazUO(Still named ClassicUO.exe) as a reference by clicking `Project -> Add Project Reference`:  
 ![image](https://github.com/bittiez/TazUO/assets/3859393/217aa3ca-8b21-47a9-b32e-18bd4ef9eb98)  
