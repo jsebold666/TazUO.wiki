@@ -1,5 +1,6 @@
 # Scripts
 ℹ️ This system needs TazUO v3.16.0+  
+[Examples](https://github.com/bittiez/TazUO-Scripts/tree/main)  
 Scripts is something TazUO ported over from ServUO where you can write C# scripts with access to many events and classes to alter the client without needing to create a fork and build your own version of TazUO.
 
 ## Getting started
