@@ -1,4 +1,5 @@
 # Scripts
+ℹ️ This system needs TazUO v3.16.0+  
 Scripts is something TazUO ported over from ServUO where you can write C# scripts with access to many events and classes to alter the client without needing to create a fork and build your own version of TazUO.
 
 ## Getting started
@@ -9,6 +10,7 @@ Scripts is something TazUO ported over from ServUO where you can write C# script
 ![image](https://github.com/bittiez/TazUO/assets/3859393/cd60a9e9-788e-4102-9543-65ded92acd19)  
 
 - Name it whatever you'd like and wherever you'd like. If it asks what `.net` version you can pick any version, we are going to manually change this after as VS doesn't support the version we are using for TUO.  
+ℹ️ If you choose your TazUO/Scripts/ directory for the location of this project you won't need to copy .cs files over later.  
 
 - Now that you have your project open, double click the project in the solution explorer window here:  
 ![image](https://github.com/bittiez/TazUO/assets/3859393/f36d5493-f19d-4a38-93af-e27a08def974)  
@@ -20,6 +22,9 @@ Scripts is something TazUO ported over from ServUO where you can write C# script
 ![image](https://github.com/bittiez/TazUO/assets/3859393/217aa3ca-8b21-47a9-b32e-18bd4ef9eb98)  
 
 Start `grammin!
+
+## Importing to TazUO
+When you have a script you like, you can just copy the `.cs` file to `TazUO/Scripts/` and restart your client.
 
 ## Notes
 The `public static void Configure()` method will be called right before the game is fully loaded, this is the best place to set up various configurations you may need to do.  
