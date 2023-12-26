@@ -10,7 +10,6 @@ Scripts is something TazUO ported over from ServUO where you can write C# script
 ![image](https://github.com/bittiez/TazUO/assets/3859393/cd60a9e9-788e-4102-9543-65ded92acd19)  
 
 - Name it whatever you'd like and wherever you'd like. If it asks what `.net` version you can pick any version, we are going to manually change this after as VS doesn't support the version we are using for TUO.  
-ℹ️ If you choose your TazUO/Scripts/ directory for the location of this project you won't need to copy .cs files over later.  
 
 - Now that you have your project open, double click the project in the solution explorer window here:  
 ![image](https://github.com/bittiez/TazUO/assets/3859393/f36d5493-f19d-4a38-93af-e27a08def974)  
