@@ -12,4 +12,7 @@ To get the hotkey to show up your marco name must be the spell name exactly, an 
 TazUO added a health indicator that will show a red border based on your health loss  
 ![image](https://github.com/bittiez/TazUO/assets/3859393/4e5916df-9a77-4662-9f3e-d45c96505c85)
 
-Check it out under `Options->TazUO->Misc`
+Check it out under `Options->TazUO->Misc`  
+
+## Quick item drop
+If you hold Ctrl and drop an item anywhere in the game window it will attempt to drop it near your feet.  
