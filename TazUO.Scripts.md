@@ -27,7 +27,10 @@ Start `grammin!
 When you have a script you like, you can just copy the `.cs` file to `TazUO/Scripts/` and restart your client.
 
 ## Notes
-The `public static void Configure()` method will be called right before the game is fully loaded, this is the best place to set up various configurations you may need to do.  
+The `public static void Configure()` method will be called no sooner than immediately before the game is fully loaded, this is the best place to set up various configurations you may need to do.  
 
-The `public static void Initialize()` method will be called after the game is loaded, but right before it is started, so it is best to use this to set up event handlers or command registers. Don't try to make changes here as much of it may not be started yet.  
-You can use the OnConnected event to start up things as this is when the player is in game.
+The `public static void Initialize()` method will be called no sooner than the game is loaded, potentially right before it is started, so it is best to use this to set up event handlers or command registers. Don't try to make changes here as much of it may not be started yet.  
+
+To keep client load times down, Configure and Initialize are run on a separate thread, if compiling is taking a long time the game will continue to load and these methods may get called later than expected.  
+
+You can use the OnConnected event to start up things as this is when the player is in game.  
