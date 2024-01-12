@@ -3,6 +3,7 @@
 
 
 # This is for build the project from scratch. You can download a pre-built version [here](https://github.com/bittiez/TazUO/releases/tag/AutoBuild)  
+After downloading a pre-build you can run `bash ClassicUO` inside the TUO folder.  
 
 
 ## This guide was done using Ubuntu, you may need to change a few commands depending on your OS
@@ -33,7 +34,7 @@ For the next step you may have issues if you don't run this first: `git config -
 `sudo apt-get install mono-runtime`
 
 
-Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe`
+Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe` or `bash ClassicUO`  
 
 
 Error about libsdl? -> `sudo apt-get install libsdl2-2.0`
