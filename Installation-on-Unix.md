@@ -31,7 +31,7 @@ For the next step you may have issues if you don't run this first: `git config -
 `dotnet publish -c Release`  
 
 
-`sudo apt-get install mono-runtime`
+`sudo apt-get install mono-devel`
 
 
 Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe` or `bash ClassicUO`  
