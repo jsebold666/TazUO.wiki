@@ -2,6 +2,9 @@
 ℹ️ Every change made to TazUO is automatically built on Mac, Ubuntu and Windows. [See here](https://github.com/bittiez/TazUO/actions)
 
 
+# This is for build the project from scratch. You can download a pre-built version [here](https://github.com/bittiez/TazUO/releases/tag/AutoBuild)  
+
+
 ## This guide was done using Ubuntu, you may need to change a few commands depending on your OS
 
 ### Install git && Clone TazUO
