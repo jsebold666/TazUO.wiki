@@ -22,7 +22,7 @@ For the next step you may have issues if you don't run this first: `git config -
 `git clone https://github.com/bittiez/TazUO.git . --recursive` <-- Clone TazUO into current folder  
 
 
-`sudo apt-get install dotnet-sdk-6.0` <-- Install dotnet  
+`sudo apt-get install dotnet-sdk-7.0` <-- Install dotnet  
 
 
 `dotnet build -c Release`  
