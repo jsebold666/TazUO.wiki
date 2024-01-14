@@ -24,18 +24,16 @@ For the next step you may have issues if you don't run this first: `git config -
 
 `sudo apt install dotnet-sdk-7.0` <-- Install dotnet  
 
+`sudo apt install zlib1g-dev` <-- Install Zlib  
 
 `dotnet build -c Release`  
 
-
 `dotnet publish -c Release`  
 
+`sudo apt install mono-devel`  
 
-`sudo apt install mono-devel`
-
-`sudo apt install zlib1g-dev`
 
 Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe`  
 
 
-Error about libsdl? -> `sudo apt-get install libsdl2-2.0`
+Error about libsdl? -> `sudo apt install libsdl2-2.0-0`
