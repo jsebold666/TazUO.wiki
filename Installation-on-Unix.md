@@ -10,7 +10,7 @@ After downloading a pre-build you can run `bash ClassicUO` inside the TUO folder
 
 ### Install git && Clone TazUO
 
-`sudo apt-get install git` <-- Install git  
+`sudo apt install git` <-- Install git  
 
 
 `mkdir TazUO && cd TazUO` <-- Create and enter TazUO folder  
@@ -22,7 +22,7 @@ For the next step you may have issues if you don't run this first: `git config -
 `git clone https://github.com/bittiez/TazUO.git . --recursive` <-- Clone TazUO into current folder  
 
 
-`sudo apt-get install dotnet-sdk-7.0` <-- Install dotnet  
+`sudo apt install dotnet-sdk-7.0` <-- Install dotnet  
 
 
 `dotnet build -c Release`  
@@ -31,8 +31,9 @@ For the next step you may have issues if you don't run this first: `git config -
 `dotnet publish -c Release`  
 
 
-`sudo apt-get install mono-devel`
+`sudo apt install mono-devel`
 
+`sudo apt install zlib1g-dev`
 
 Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe`  
 
