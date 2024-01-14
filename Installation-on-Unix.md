@@ -33,6 +33,10 @@ For the next step you may have issues if you don't run this first: `git config -
 `sudo apt install mono-devel`  
 
 
+Now we need to copy included dependency libraries to your installs location:  
+`sudo cp -a bin/dist/lib64/. /lib/`  <-- copy them over
+`ldconfig -p ` <-- rebuild cache  
+
 Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe`  
 
 
