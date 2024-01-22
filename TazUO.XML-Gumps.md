@@ -168,7 +168,7 @@ An example to run a macro named f12:
 ## HP Image bar `<hp_bar_image>`  
 `hue_normal` `hue_background` `hue_poisoned`  
 `direction` Up or Right(Weather the bar moves to the right or up based on hp percentage)  
-`image_background` `image_foreground`
+`image_background` `image_foreground`  `image_foreground_poisoned`  
 ```xml
 		<hp_bar_image x="100" width="20" height="500" hue_normal="60" hue_poisoned="1" hue_background="700" direction="up" image_background="31" image_foreground="31" />
 ```
