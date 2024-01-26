@@ -34,3 +34,10 @@ The `public static void Initialize()` method will be called no sooner than the g
 To keep client load times down, Configure and Initialize are run on a separate thread, if compiling is taking a long time the game will continue to load and these methods may get called later than expected.  
 
 You can use the OnConnected event to start up things as this is when the player is in game.  
+
+You can create an `Assemblies.cfg` file inside your Data file(TazUO/Data/) to add custom assemblies needed for your scripts such as:  
+```
+System.Linq.dll
+```
+
+However these files must be present. (In the .exe directory)
