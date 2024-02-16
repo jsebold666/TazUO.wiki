@@ -27,6 +27,7 @@ This will create an empty `settings.json` file to edit with your uo and server i
 
 ### Install git && Clone TazUO
 <details><summary>Build from source</summary>
+
 `sudo apt install git` <-- Install git  
 
 
@@ -49,6 +50,7 @@ For the next step you may have issues if you don't run this first: `git config -
 </details>
 
 <details><summary>Download prebuilt</summary>
+
 Download the Linux zip from the [autobuild releases](https://github.com/bittiez/TazUO/releases/tag/AutoBuild).
 
 Extract wherever you'd like.
