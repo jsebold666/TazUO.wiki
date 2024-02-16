@@ -25,7 +25,6 @@ This will create an empty `settings.json` file to edit with your uo and server i
 
 ## This guide was done using Ubuntu, you may need to change a few commands depending on your OS
 
-### Install git && Clone TazUO
 <details><summary>Build from source</summary>
 
 `sudo apt install git` <-- Install git  
