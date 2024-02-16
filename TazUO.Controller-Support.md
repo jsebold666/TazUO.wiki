@@ -7,3 +7,6 @@ We've added controller support here at TazUO for all your steam decks, legion go
 `Menu button` open and close the options menu  
 
 Most other buttons can be bound to Macros the same way you would bind keyboard keys in the menu.  
+
+# Settings
+`Options->TazUO->Controller` or type `-optlink 15:1023`
