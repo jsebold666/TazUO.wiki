@@ -61,7 +61,7 @@ Open a terminal in that folder.
 Now we need to copy included dependency libraries to your installs location:  
 | From Source | From Prebuilt release |
 | ----------- | --------------------- |
-| `sudo cp -a bin/dist/lib64/. ./` | `sudo cp ./lib64/. ./` |
+| `sudo cp -a bin/dist/lib64/. bin/dist/` | `sudo cp ./lib64/. ./` |
 
 Now TazUO is ready to go, start it via:  
 | From Source | From Prebuilt release |
