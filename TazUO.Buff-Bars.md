@@ -6,4 +6,4 @@
 
 We've added an improved buff bar with cool down bars to have a better visual of when a buff is going to expire.
 
-The color of the buff cool down bar can be customized in `Options->Combat-Spells`
+The color of the buff cool down bar can be customized in `Options->TazUO->Misc` or type `-optlink 15:1020`
