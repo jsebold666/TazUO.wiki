@@ -44,9 +44,8 @@ For the next step you may have issues if you don't run this first: `git config -
 
 `sudo apt install zlib1g-dev` <-- Install Zlib  
 
-`dotnet build -c Release`  
+`dotnet publish src/ClassicUO.Client/ClassicUO.Client.csproj -c Release -o ../../bin/dist`  
 
-`dotnet publish -c Release`
 </details>
 
 <details><summary>Download prebuilt</summary>
