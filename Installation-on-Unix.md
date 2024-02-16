@@ -61,11 +61,11 @@ Open a terminal in that folder.
 Now we need to copy included dependency libraries to your installs location:  
 | From Source | From Prebuilt release |
 | ----------- | --------------------- |
-| `sudo cp -a bin/dist/lib64/. bin/dist/` | `sudo cp ./lib64/. ./` |
+| `sudo cp -a ./bin/Release/lib64/. ./bin/Release/` | `sudo cp ./lib64/. ./` |
 
 Now TazUO is ready to go, start it via:  
 | From Source | From Prebuilt release |
 | ----------- | --------------------- |
-| `mono bin/dist/ClassicUO.exe` | `mono ./ClassicUO.exe` |
+| `mono ./bin/Release/ClassicUO.exe` | `mono ./ClassicUO.exe` |
 
 Error about libsdl? -> `sudo apt install libsdl2-2.0-0`
