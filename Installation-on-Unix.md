@@ -61,7 +61,7 @@ Open a terminal in that folder.
 Now we need to copy included dependency libraries to your installs location:  
 | From Source | From Prebuilt release |
 | ----------- | --------------------- |
-| `sudo cp -a ./bin/Release/lib64/. ./bin/Release/` | `sudo cp ./lib64/. ./` |
+| `sudo cp -a ./bin/Release/lib64/. ./bin/Release/` | `sudo cp -a ./lib64/. ./` |
 
 If you built yourself:  
 `cd ./bin/Release`  
