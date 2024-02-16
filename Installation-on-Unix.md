@@ -26,7 +26,7 @@ This will create an empty `settings.json` file to edit with your uo and server i
 ## This guide was done using Ubuntu, you may need to change a few commands depending on your OS
 
 ### Install git && Clone TazUO
-
+<details><summary>Build from source</summary>
 `sudo apt install git` <-- Install git  
 
 
@@ -45,16 +45,27 @@ For the next step you may have issues if you don't run this first: `git config -
 
 `dotnet build -c Release`  
 
-`dotnet publish -c Release`  
+`dotnet publish -c Release`
+</details>
+
+<details><summary>Download prebuilt</summary>
+Download the Linux zip from the [autobuild releases](https://github.com/bittiez/TazUO/releases/tag/AutoBuild).
+
+Extract wherever you'd like.
+
+Open a terminal in that folder.
+</details>
 
 `sudo apt install mono-devel`  
 
-
 Now we need to copy included dependency libraries to your installs location:  
-`sudo cp -a bin/dist/lib64/. /lib/`  <-- copy them over
-`ldconfig -p ` <-- rebuild cache  
+| From Source | From Prebuilt release |
+| ----------- | --------------------- |
+| `sudo cp -a bin/dist/lib64/. ./` | `sudo cp ./lib64/. ./` |
 
-Now TazUO is ready to go under `TazUO/bin/dist/` -> `ClassicUO.exe` via `mono bin/dist/ClassicUO.exe`  
-
+Now TazUO is ready to go, start it via:  
+| From Source | From Prebuilt release |
+| ----------- | --------------------- |
+| `mono bin/dist/ClassicUO.exe` | `mono ./ClassicUO.exe` |
 
 Error about libsdl? -> `sudo apt install libsdl2-2.0-0`
