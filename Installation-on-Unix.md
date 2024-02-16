@@ -2,9 +2,6 @@
 ℹ️ Every change made to TazUO is automatically built on Mac, Ubuntu and Windows. [See here](https://github.com/bittiez/TazUO/actions)
 
 
-# This is for build the project from scratch. You can download a pre-built version [here](https://github.com/bittiez/TazUO/releases/tag/AutoBuild)  
-After downloading a pre-build you can run `bash ClassicUO` inside the TUO folder.  
-
 
 ## For Mac OS, courtesy of Pretzl  
 Download and install Mono 6.12 from [mono-project.com](https://download.mono-project.com/archive/6.12.0/macos-10-universal/MonoFramework-MDK-6.12.0.199.macos10.xamarin.universal.pkg). Additional information can be found [here](https://www.mono-project.com/docs/getting-started/install/mac/).  
