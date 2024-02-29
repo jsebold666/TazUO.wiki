@@ -1,5 +1,5 @@
 # Drag select key modifiers
-![image](https://user-images.githubusercontent.com/3859393/232126648-d9e9a5c3-cfa8-4ea4-9629-bf0bdc5758dd.png)
+![image](https://github.com/bittiez/TazUO/assets/3859393/265e3be5-25f3-4a05-a0a1-c7c5e3fb9eca)
 
 ℹ️ Keep in mind, this is a very old game, by default the server does not send information to determine weather a mobile is a player, npc or monster
 
