@@ -10,4 +10,5 @@ Multiple options to add colour for lasttarget, state (poisoned / paralyzed) as w
 note: Poison > Paralyze > YellowHits>LastTarget
 
 note: Originates from before ClassicUO added this too
+
 ![image](https://github.com/user-attachments/assets/595b22dc-ea39-469d-b7c3-4195f0486089)
