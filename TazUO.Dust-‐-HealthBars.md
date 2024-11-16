@@ -1,4 +1,3 @@
-# TazUO.Dust ‐ HealthBars
 mods to custom healthbars 
 
 ![image](https://github.com/user-attachments/assets/8c243cd6-793d-4a28-aae3-d4854cd40935)
