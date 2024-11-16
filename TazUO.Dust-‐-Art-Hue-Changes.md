@@ -1,4 +1,4 @@
-Changes to ingame art
+# Art Hue Changes
 
 For all those, there's an option to choose colours from a dye tub or use preset neon colours (White, Pink, Ice, Fire) 
 ![image](https://github.com/user-attachments/assets/7d03bef5-d06b-4807-a156-cf508bdb3413)
