@@ -46,24 +46,14 @@ For the next step you may have issues if you don't run this first: `git config -
 
 <details><summary>Download prebuilt</summary>
 
-Download the Linux zip from the [autobuild releases](https://github.com/jsebold666/TazUO/releases/tag/AutoBuild).
+Download the latest zip [here](https://github.com/jsebold666/TazUO/releases/latest).
 
 Extract wherever you'd like.
 
-Open a terminal in that folder.
 </details>
 
-`sudo apt install mono-devel`  
+Make the `ClassicUO.bin.x86_x64` file executable.  
 
-Now we need to copy included dependency libraries to your installs location:  
-| From Source | From Prebuilt release |
-| ----------- | --------------------- |
-| `sudo cp -a ./bin/Release/lib64/. ./bin/Release/` | `sudo cp -a ./lib64/. ./` |
-
-If you built yourself:  
-`cd ./bin/Release`  
-
-Now TazUO is ready to go, start it via:  
-`mono ./ClassicUO.exe` |
+Run that file via double clicking or terminal.  
 
 Error about libsdl? -> `sudo apt install libsdl2-2.0-0`
