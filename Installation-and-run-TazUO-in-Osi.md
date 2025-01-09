@@ -76,4 +76,6 @@ For connect in your tazuo client just need click in start client.
 
 ![image](https://github.com/user-attachments/assets/780d1133-eee0-46dd-a46f-8396f84a06d1)
 
+Not all features may work, but it's already a start for using Tazuo on OSI.
+
 
