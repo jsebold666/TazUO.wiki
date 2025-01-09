@@ -38,4 +38,44 @@ Click in icon to configure shards info
 
 ![image](https://github.com/user-attachments/assets/f3b49a86-704d-42f1-b549-dfee3c4e5b67)
 
-Click in icon to configure shards info
+Click in icon to configure Tazuo Version
+
+![image](https://github.com/user-attachments/assets/4a37571b-69fe-4ece-8c37-434fbb28f83b)
+
+Put name and path you need point to your tazuo folder installation, after this press in + button and ok(+save)
+
+![image](https://github.com/user-attachments/assets/25c18569-4848-43c2-a2f3-7f9a1820d4b8)
+
+After this you need configure access for server
+
+Name, address and port -> `login.ultimaonline.com port 7776`
+
+In version client you need put version for your client, just need run client original to get this version.
+
+In options **MUL or UOP Fileapth** you pointer to your original client UO.
+
+And in select client you select your client with saved in lasted configure.
+
+After this click **Add** and **Save**
+
+![image](https://github.com/user-attachments/assets/f69393dc-1e85-4bdd-a0d1-57efcc2076c6)
+
+Now you is select shard with you saved in lasted configure.
+
+Click and + button and after this save.
+
+![image](https://github.com/user-attachments/assets/df2432d1-5a8b-4c9d-bba6-74e3bd70d590)
+This is all configure ok
+
+
+![image](https://github.com/user-attachments/assets/496c3665-0229-4fdf-8084-ce41a3742265)
+
+After this you just need press in connect
+
+![image](https://github.com/user-attachments/assets/b3b17c90-c700-44ec-8199-0a5babc4ead7)
+
+For connect in your tazuo client just need click in start client.
+
+![image](https://github.com/user-attachments/assets/780d1133-eee0-46dd-a46f-8396f84a06d1)
+
+
