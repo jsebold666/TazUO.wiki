@@ -7,9 +7,10 @@ UOStealth is a third-party tool for Ultima Online that allows players to automat
 ## Download UOStealth
 
 1. System Requirements
-Visit the [official UOStealth website](http://uostealth.com/) or a trusted repository for the tool.
+Visit the [official UOStealth website](https://stealth.od.ua/).
 Download the latest version of the UOStealth installer.
 
 
 ## Install and Configure UOStealth
+
 
