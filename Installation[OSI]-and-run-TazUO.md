@@ -48,7 +48,9 @@ Enter a name for your configuration and the path to your Tazuo folder.
 
 Click the + button and then click OK to save your configuration.
 
-![image](https://github.com/user-attachments/assets/25c18569-4848-43c2-a2f3-7f9a1820d4b8)
+_**Don't lost active encryption client**_
+
+![image](https://github.com/user-attachments/assets/50e0876f-c969-4ee7-8853-7a54cd53ecd6)
 
 Next, configure access to the server:
 
