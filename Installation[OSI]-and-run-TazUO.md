@@ -78,6 +78,17 @@ For connect in your tazuo client just need click in start client.
 
 ![image](https://github.com/user-attachments/assets/780d1133-eee0-46dd-a46f-8396f84a06d1)
 
+#####  Configure razor or classic assist for open with tazuo
+
+![Captura de Tela 2025-01-09 às 11 34 46 AM](https://github.com/user-attachments/assets/653cb4fb-5743-4300-8e54-67e8e8260622)
+
+Access settings button icon in your uostealth.
+
+
+
+![image](https://github.com/user-attachments/assets/4719cc7f-5e22-4dc4-94ec-5d9df8f1a033)
+
+
 Not all features may work, but it's already a start for using Tazuo on OSI.
 
 
