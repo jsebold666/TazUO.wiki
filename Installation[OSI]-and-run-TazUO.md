@@ -53,6 +53,7 @@ _**Don't lost active encryption client**_
 ![image](https://github.com/user-attachments/assets/50e0876f-c969-4ee7-8853-7a54cd53ecd6)
 
 Next, configure access to the server:
+![image](https://github.com/user-attachments/assets/12b41fa5-e4e3-4b6c-8371-1b4ef32c60a8)
 
 In the Server Name, Address, and Port, enter: login.ultimaonline.com port 7776
 For the Client Version, run your original Ultima Online client to find the required version and input it here.
