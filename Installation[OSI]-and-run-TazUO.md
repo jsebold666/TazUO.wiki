@@ -60,8 +60,6 @@ For the Client Version, run your original Ultima Online client to find the requi
 In the MUL or UOP File Path, point to your original client’s directory.
 In the Select Client dropdown, choose the client you just configured.
 
-![image](https://github.com/user-attachments/assets/f69393dc-1e85-4bdd-a0d1-57efcc2076c6)
-
 Once everything is set up, click Add and then Save.
 
 ![image](https://github.com/user-attachments/assets/df2432d1-5a8b-4c9d-bba6-74e3bd70d590)
